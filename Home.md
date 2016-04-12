@@ -2,8 +2,8 @@ Welcome to the red-diamond wiki!
 
 This wiki will serve as a place to do some documentation about this project.
 
-== Recommended Reading ==
+## Recommended Reading ##
 * [[Debugging]]
 
-== Project Maintenance ==
+## Project Maintenance ##
 * [[Static Analysis]]
