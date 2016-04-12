@@ -9,3 +9,5 @@ This project is using an awesome realtime [OS] (). Big thanks to Giovanni for pr
 ## libmad
 
 ## dsplib
+
+# Firmware
