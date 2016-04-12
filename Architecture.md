@@ -1,3 +1,5 @@
 # Hardware
 ## Blockdiagramm
-## Software
+## Schematic
+## PCB
+# Software
