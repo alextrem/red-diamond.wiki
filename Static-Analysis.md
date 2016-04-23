@@ -8,6 +8,6 @@ It also supports cross compiling, like we use.
     $ cd projects/red-diamond
     $ scan-build --use-cc <path-to-compiler>/arm-none-eabi-gcc make clean all
 
-Follow the instructions where the output is stored and take view with
+Follow the instructions where the output is stored and take a look with
 
     $ scan-view <path-of-the-output>
